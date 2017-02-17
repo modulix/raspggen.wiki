@@ -21,6 +21,8 @@ H/W path  Device  Class      Description
 <pre>
 gentoo ~ # /opt/vc/bin/vcgencmd measure_temp
 temp=49.4'C
+</pre>
+<pre>
 gentoo ~ # /opt/vc/bin/vcgencmd get_config int
 arm_freq=800
 audio_pwm_mode=1
@@ -57,6 +59,8 @@ gentoo ~ # lsusb
 Bus 001 Device 003: ID 0424:ec00 Standard Microsystems Corp. SMSC9512/9514 Fast Ethernet Adapter
 Bus 001 Device 002: ID 0424:9514 Standard Microsystems Corp. SMC9514 Hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+</pre>
+<pre>
 gentoo ~ # free -h
               total        used        free      shared  buff/cache   available
 Mem:           734M        647M         52M         52K         34M         72M
