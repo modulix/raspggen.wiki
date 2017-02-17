@@ -1,8 +1,5 @@
 # Raspggen
-<pre>
-gentoo ~ # uname -a
-Linux gentoo 4.4.47-v7+ #15 SMP PREEMPT Mon Feb 13 20:51:32 CET 2017 armv7l ARMv7 Processor rev 4 (v7l) BCM2709 GNU/Linux
-</pre>
+## Hardware
 <pre>
 gentoo ~ # lshw -short
 H/W path  Device  Class      Description
@@ -21,7 +18,22 @@ H/W path  Device  Class      Description
 /2        wlan0   network    Wireless interface
 /3        eth0    network    Ethernet interface
 </pre>
+<pre>
+gentoo ~ # lsusb
+Bus 001 Device 003: ID 0424:ec00 Standard Microsystems Corp. SMSC9512/9514 Fast Ethernet Adapter
+Bus 001 Device 002: ID 0424:9514 Standard Microsystems Corp. SMC9514 Hub
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+gentoo ~ # free -h
+              total        used        free      shared  buff/cache   available
+Mem:           734M        647M         52M         52K         34M         72M
+Swap:          2.0G        1.6G        379M
+</pre>
 ## Kernel
+<pre>
+gentoo ~ # uname -a
+Linux gentoo 4.4.47-v7+ #15 SMP PREEMPT Mon Feb 13 20:51:32 CET 2017 armv7l ARMv7 Processor rev 4 (v7l) BCM2709 GNU/Linux
+</pre>
+
 ### Install kernel sources
 <pre>
 cd /usr/src
