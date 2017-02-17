@@ -19,6 +19,40 @@ H/W path  Device  Class      Description
 /3        eth0    network    Ethernet interface
 </pre>
 <pre>
+gentoo ~ # /opt/vc/bin/vcgencmd measure_temp
+temp=49.4'C
+gentoo ~ # /opt/vc/bin/vcgencmd get_config int
+arm_freq=800
+audio_pwm_mode=1
+config_hdmi_boost=5
+core_freq=400
+desired_osc_freq=0x36ee80
+disable_commandline_tags=2
+disable_l2cache=1
+force_eeprom_read=1
+force_pwm_open=1
+framebuffer_ignore_alpha=1
+framebuffer_swap=1
+gpu_freq=300
+hdmi_drive=2
+hdmi_force_cec_address=65535
+hdmi_force_hotplug=1
+init_uart_clock=0x2dc6c00
+lcd_framerate=60
+mask_gpu_interrupt0=1024
+mask_gpu_interrupt1=26370
+over_voltage_avs=0x16e36
+over_voltage_avs_boost=0x16e36
+overscan_bottom=48
+overscan_left=48
+overscan_right=48
+overscan_top=48
+pause_burst_frames=1
+program_serial_random=1
+sdram_freq=450
+temp_limit=85
+</pre>
+<pre>
 gentoo ~ # lsusb
 Bus 001 Device 003: ID 0424:ec00 Standard Microsystems Corp. SMSC9512/9514 Fast Ethernet Adapter
 Bus 001 Device 002: ID 0424:9514 Standard Microsystems Corp. SMC9514 Hub
