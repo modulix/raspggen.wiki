@@ -36,7 +36,10 @@ cd /usr/src/linux
 # git pull
 make menuconfig
 </pre>
-The kernel /proc/config.gz : (TODO link)
+The kernel config : [.config](https://github.com/modulix/raspggen/blob/master/kernel.conf)
+<pre>
+zcat /proc/config.gz > /usr/src/linux/.config
+</pre>
 ### Compile kernel
 <pre>
 mount /boot
