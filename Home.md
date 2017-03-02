@@ -1,4 +1,8 @@
 # Raspggen
+
+Warning : For now, with opengl flag enabled, the system is unstable (many crash and freeze).
+I'm still trying to find a stable configuration with vc4 enabled (means to use gles2 use flag).
+
 ## Hardware
 <pre>
 gentoo ~ # lshw -short
@@ -218,4 +222,7 @@ gentoo ~ # systemctl list-units -a | grep '[.]service '
   user@1000.service                                                                                                       loaded    active   running   User Manager for UID 1000                                                                
   wpa_supplicant.service                                                                                                  loaded    active   running   WPA supplicant                                                                           
 </pre>
-</pre>
+
+## Links
+* https://github.com/anholt/mesa/wiki/VC4-OpenGL-support (for now we need to USE=-opengl)
+
