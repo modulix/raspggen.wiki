@@ -88,7 +88,9 @@ cd /usr/src/linux
 # git pull
 make menuconfig
 </pre>
-The kernel config : [.config](https://github.com/modulix/raspggen/blob/master/kernel.conf)
+To start, you can use this kernel config : [.config](https://github.com/modulix/raspggen/blob/master/kernel.conf)
+
+or get your current one, if available :
 <pre>
 zcat /proc/config.gz > /usr/src/linux/.config
 </pre>
