@@ -1,7 +1,14 @@
-# Raspggen
+# raspggen
 
-Warning : For now, with opengl flag enabled, the system is unstable (many crash and freeze).
-I'm still trying to find a stable configuration with vc4 enabled (means to use gles2 use flag).
+I'm trying to publish here all resources needed to build a Gnome on Raspberry Pi3 with systemd enabled using Gentoo.
+
+You're welcome.
+
+Warning :
+For now, with opengl flag enabled, the system is unstable (many crash and freeze).
+(faut croire que c'est une spécialité française la ggen qui passe pas...)
+
+==> I'm still working on a stable configuration with vc4 enabled (means to use gles2 use flag).
 
 ## Hardware
 <pre>
