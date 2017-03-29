@@ -6,6 +6,22 @@ You're welcome.
 
 ## Hardware
 <pre>
+raspggen ~ # lscpu 
+Architecture:          aarch64
+Byte Order:            Little Endian
+CPU(s):                4
+On-line CPU(s) list:   0-3
+Thread(s) per core:    1
+Core(s) per socket:    4
+Socket(s):             1
+Model:                 4
+CPU max MHz:           900.0000
+CPU min MHz:           600.0000
+BogoMIPS:              38.40
+Flags:                 fp asimd evtstrm crc32
+</pre>
+
+<pre>
 raspggen ~ # lshw -short
 H/W path  Device  Class      Description
 ========================================
