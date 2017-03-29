@@ -23,10 +23,7 @@ H/W path  Device  Class      Description
 /2        wlan0   network    Wireless interface
 /3        eth0    network    Ethernet interface
 </pre>
-<pre>
-raspggen ~ # uname -a
-Linux raspggen 4.10.5-v8+ #2 SMP PREEMPT Fri Mar 24 07:46:15 GMT 2017 aarch64 GNU/Linux
-</pre>
+
 
 
 <pre>
@@ -35,16 +32,23 @@ Bus 001 Device 003: ID 0424:ec00 Standard Microsystems Corp. SMSC9512/9514 Fast 
 Bus 001 Device 002: ID 0424:9514 Standard Microsystems Corp. SMC9514 Hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 </pre>
+
 <pre>
 raspggen ~ # free -h
               total        used        free      shared  buff/cache   available
 Mem:           915M        822M         11M         40K         81M         76M
 Swap:          2.0G        478M        1.5G
 </pre>
+
 ## Kernel
+
 <pre>
+raspggen ~ # uname -a
+Linux raspggen 4.10.5-v8+ #2 SMP PREEMPT Fri Mar 24 07:46:15 GMT 2017 aarch64 GNU/Linux
+</pre>
 
 ### Install kernel sources
+
 <pre>
 cd /usr/src
 git clone --depth 1 git://github.com/raspberrypi/linux -b rpi-4.10.y github-raspberrypi-linux
@@ -52,7 +56,9 @@ ln -snf github-raspberrypi-linux linux
 cd linux
 make bcmrpi3_defconfig
 </pre>
+
 ### Configure kernel
+
 <pre>
 cd /usr/src/linux
 # git pull
