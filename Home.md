@@ -23,6 +23,7 @@ H/W path  Device  Class      Description
 /2        wlan0   network    Wireless interface
 /3        eth0    network    Ethernet interface
 </pre>
+<pre>
 raspggen ~ # uname -a
 Linux raspggen 4.10.5-v8+ #2 SMP PREEMPT Fri Mar 24 07:46:15 GMT 2017 aarch64 GNU/Linux
 </pre>
